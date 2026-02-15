@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+.signature {
+    margin-top: 25px;
+    font-weight: 600;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4e8d;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4e8d;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    color: white;
+    animation: float 6s linear infinite;
+    font-size: 18px;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh) scale(1); opacity: 1;}
+    100% {transform: translateY(-10vh) scale(1.5); opacity: 0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>To My Baby Boy ❤️</h1>
+    <p>
+        Kaviin,My love,<br><br>
+        Every moment with you feels like magic written into my destiny.
+        Even on the hardest days, your presence feels like home.
+        You are my calm in chaos, my laughter in silence,
+        and the reason my heart smiles for no reason at all.
+        You are the BESTESTESTESTESTESTEST I've had in my life. You make me feel so special.
+        You make me smile for no reason. You will always remain my sweet boy,
+        no matter what and who you are. You"re my little princess. I love you so much My baby boy. 
+        <br><br>
+
+        If ever we stumble, remember this —
+        I choose you. Always. You always felt like a blessing in disguise.
+    </p>
+
+    <div class="signature">
+        Forever yours,<br>
+        Idly Gundaaaa 💌
+    </div>
+
+    <button onclick="showLove()">Click for a Surprise ❤️</button>
+</div>
+
+<script>
+function showLove() {
+    alert("No matter what happens, I love you endlessly ❤️");
+}
+
+// Generate floating hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}, 500);
+</script>
+
+</body>
+</html>
